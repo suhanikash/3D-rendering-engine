@@ -2,7 +2,7 @@
 
 A modular rendering system developed at Cal Poly SLO (CPE 101) to simulate the physics of light transport and geometric intersection. This project implements a custom linear algebra foundation to calculate ray-sphere intersections, recursive shading logic, and shadow occlusion.
 
-## 📐 Computational Architecture
+## Computational Architecture
 This engine is built on a strictly object-oriented framework designed to handle high-precision 3D coordinate transformations.
 
 ### 1. Vector Optics & Geometry
@@ -23,7 +23,7 @@ The engine employs a sophisticated lighting model to achieve realistic surface r
 * `cast.py`: The primary rendering pipeline that manages the ray-tracing loop and color-scaling logic.
 * `tests.py`: A comprehensive unit testing suite ensuring mathematical integrity and edge-case handling.
 
-## 🚀 Execution
+## Execution
 The engine generates raw image data in the **Netpbm (PPM)** format by casting rays through a virtual viewport.
 
 ```bash
